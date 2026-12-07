@@ -2,10 +2,10 @@
   "id": "zimoxy-client-1.4",
   "version": "1.4",
   "name": "Zimoxy Client 1.4 — Ecosistema conectado",
-  "tag": "Update",
+  "tag": "Game",
   "notes": "Noticias conectadas con Supabase, servidores locales con servidores oficiales y skins sincronizadas entre la web y el cliente.",
   "publishedAt": "2026-12-06T00:00:00Z",
-  "asset": "ZimoxyClient.zip",
-  "downloadUrl": "https://github.com/FluxzyCorporations/Zimoxy-Client/releases/download/Game/ZimoxyClient.zip",
+  "asset": "zimoxyClient.zip",
+  "downloadUrl": "https://github.com/FluxzyCorporations/Zimoxy-Client/releases/download/Game/zimoxyClient.zip",
   "size": 183441735
 }
